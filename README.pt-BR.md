@@ -1,4 +1,5 @@
 # Serviço de Pagamentos Resiliente
+[![CI](https://github.com/jansenguedes/pagamento-service-resiliente/actions/workflows/ci.yml/badge.svg)](https://github.com/jansenguedes/pagamento-service-resiliente/actions/workflows/ci.yml)
 
 [🇬🇧 English](README.md)
 
