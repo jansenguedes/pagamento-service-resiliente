@@ -19,6 +19,8 @@ Recorded failures: `TimeoutException`, HTTP 5xx from the acquirer, and a domain 
 
 ## Observability
 
+![Observability dashboard — real metrics from a 75s local load test (2,664 payments, 0 errors)](docs/grafana-dashboard.png)
+
 Built by someone who works with monitoring every day — the service exposes:
 
 - **Prometheus metrics** via Spring Boot Actuator + Micrometer (`/actuator/prometheus`)

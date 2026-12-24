@@ -19,6 +19,8 @@ Falhas registradas: `TimeoutException`, HTTP 5xx do adquirente e exceção de do
 
 ## Observabilidade
 
+![Dashboard de observabilidade — métricas reais de teste de carga local de 75s (2.664 pagamentos, 0 erros)](docs/grafana-dashboard.png)
+
 Construído por quem trabalha com monitoramento todo dia — o serviço expõe:
 
 - **Métricas Prometheus** via Spring Boot Actuator + Micrometer (`/actuator/prometheus`)
